@@ -7,6 +7,11 @@ author_profile: true
 
 ## Articles and preprints
 
+**Hyperbolic branching Brownian motion: the empirical limit measure** <a href="https://arxiv.org/abs/2509.06730">arXiv [2509.06730]</a>
+
+*Abstract:* We study branching Brownian motion in hyperbolic space. As hyperbolic Brownian motion is transient, the normalised empirical measure of branching Brownian motion converges to a random measure $\mu_\infty$ on the boundary. We show that the Hausdorff dimension of $\mathrm{supp }\mu_\infty$ is $(2\beta)\wedge 1$ where $\beta$ is the branching rate, and that $\mu_\infty$ admits a Lebesgue density for $\beta>1/2$. This is very different to the behaviour of the set of accumulation points on the boundary where $\beta_c=1/8$ which has been shown by Lalley and Selke. This answers several questions posed by Woess in a recent survey article and similar questions posed by Candellero and Hutchcroft. We believe that our methods also apply to branching random walks on non-elementary hyperbolic groups.
+
+
 **Polynomial slowdown in space-inhomogeneous branching Brownian motion** <a href="https://arxiv.org/abs/2506.10623">arXiv [2506.10623]</a>
 
 *(Joint work with Julien Berestycki and Michel Pain)*
