@@ -82,12 +82,13 @@ analytics:
 author:
   name             : "David Geldbach"
   avatar           : "David.png"
-  bio              : "PhD student"
-  location         : "Oxford, UK"
+  bio              : "Mathematician"
+  location         :
   employer         :
   pubmed           : 
-  googlescholar    : 
-  email            : "David.geldbach@stats.ox.ac.uk"
+  googlescholar    : "https://scholar.google.com/citations?user=wltvFxwAAAAJ&hl=en"
+  hexagon          : "https://hexagonmath.org/search?q=Geldbach"
+  email            : "david.geldbach+maths@gmail.com"
   researchgate     :  
   uri              :
   bitbucket        :
@@ -103,7 +104,7 @@ author:
   impactstory      : 
   lastfm           :
   linkedin         : "david-geldbach-195306232"
-  orcid            : 
+  orcid            : "https://orcid.org/0009-0002-0167-0180"
   pinterest        :
   soundcloud       :
   stackoverflow    : 
