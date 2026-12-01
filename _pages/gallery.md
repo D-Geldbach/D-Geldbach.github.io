@@ -8,6 +8,11 @@ redirect_from:
   - /gallery.html
 ---
 
+<style>
+.archive > p > img { max-width: 70%; }
+.archive table { max-width: 70%; }
+</style>
+
 Here are some pictures of the random processes that I'm interested in. Feel free to use any of them but please give credit. 
 
 ## BRW on hyperbolic groups
