@@ -10,9 +10,15 @@ redirect_from:
 
 Here are some pictures of the random processes that I'm interested in. Feel free to use any of them but please give credit. 
 
+## BRW on hyperbolic groups
+
+In a continuation of the projects for BBM on the hyperbolic plane, you can look at branching random walks on hyperbolic groups as a discrete analogue. Here again, the limit of the empirical measure and the set of accumulation points behave very differently. You can do a more in-depth analysis here: look at the subset of all particles of speed $s$, which induce a random set of accumulation points on the boundary with dimension $f(s)$. The dimension of the limit measure and the set of accumulation points can then be read off by evaluating $f$ at the typical speed or at its supremum. In this figure, we considered the simple random walk on the genus-$2$ surface group with different reproduction numbers $\lambda$.
+
+<img src="/files/brw_hyperbolic_groups.png"  /> 
+
 ## Hyperbolic BBM
 
-This is from an ongoing project on branching Brownian motion in hyperbolic space, modelled via the Poincaré disk model. Here, a single Brownian particle converges to a uniform point on the boundary. For BBM, the empirical measure converges to a random measure on the boundary. If we increase the branching rate, then this random measure becomes more spread out in an appropriate sense. In the picture, the branching rates left to right are $0.12, 0.4$ and $1$. 
+This is from a project on branching Brownian motion in hyperbolic space, modelled via the Poincaré disk model. Here, a single Brownian particle converges to a uniform point on the boundary. For BBM, the empirical measure converges to a random measure on the boundary. If we increase the branching rate, then this random measure becomes more spread out in an appropriate sense. In the picture, the branching rates left to right are $0.12, 0.4$ and $1$. 
 
 <img src="/files/hyperbolic_BBM.png"  /> 
 
