@@ -17,7 +17,7 @@ Here are some pictures of the random processes that I'm interested in. Feel free
 
 ## BRW on hyperbolic groups
 
-In a continuation of the projects for BBM on the hyperbolic plane, you can look at branching random walks on hyperbolic groups as a discrete analogue. Here again, the limit of the empirical measure and the set of accumulation points behave very differently. You can do a more in-depth analysis here: look at the subset of all particles of speed $s$, which induce a random set of accumulation points on the boundary with dimension $f(s)$. The dimension of the limit measure and the set of accumulation points can then be read off by evaluating $f$ at the typical speed or at its supremum. In this figure, we considered the simple random walk on the genus-$2$ surface group with different reproduction numbers $\lambda$.
+In a continuation of the projects for BBM on the hyperbolic plane, you can look at branching random walks on hyperbolic groups as a discrete analogue. Here again, the limit of the empirical measure and the set of accumulation points behave very differently. You can do a more in-depth analysis here: look at the subset of all particles of speed $s$, which induce a random set of accumulation points on the boundary with dimension $f(s)$. The dimension of the limit measure and the set of accumulation points can then be read off by evaluating $f$ at the typical speed or at its supremum. Similarly, the linear speed of the minimum and maximum displacement is given by the zeroes of $f$ (unless they don't exist, then the speeds are $0$ and $1$ respectively). In this figure, we considered the simple random walk on the genus-$2$ surface group with different reproduction numbers $\lambda$.
 
 <img src="/files/brw_hyperbolic_groups.png"  /> 
 
